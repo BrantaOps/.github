@@ -14,5 +14,11 @@
 
 - [developer.branta.pro](https://developer.branta.pro)
 
-# BTCPay Server
+
+# Wallet Directory 
+
+- [Branta-Network](https://github.com/BrantaOps/branta-network)
+
+# BTCPay Server Plugin
+
 - [Plugin](https://plugin-builder.btcpayserver.org/public/plugins/branta)
